@@ -1,5 +1,7 @@
 # XB2-31512
 
+source: brurmonemt
+
 Basic info:
 - Model: SSSTC XB2-31512
 - Firmware ver: 11.02.00
