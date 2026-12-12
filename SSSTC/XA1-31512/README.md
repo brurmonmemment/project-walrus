@@ -8,3 +8,8 @@ Basic info:
 - Capacity: 512 GB (exposed capacity: 450.9 GB/420 GiB)
 - NAND: SK hynix TBD
 - Controller: Phison PS5019-E19-35
+
+## J4 (UNVERIFIED)
+J4 is a 2-pin through-hole header on the top left edge, right next to the NAND.
+
+The BROM functionality from [XB2-31512](../XB2-31512/README.md#j4) might also be in this SSD, but it hasn't been tested yet.
