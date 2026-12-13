@@ -4,10 +4,11 @@ source: brurmonemt
 
 Basic info:
 - Model: SSSTC XB2-31512
-- Firmware ver: 11.02.00
+- Type: PCIe 4.0x2 NVMe SSD
 - Capacity: 512 GB (exposed capacity: 450.9 GB/420 GiB)
-- NAND: SK hynix H25T2TC88C-X687 428A (V7 NAND)
-- Controller: Phison PS5019-E19-35
+- NAND: SK hynix H25T2TC88C-X687 428A (SK hynix 4D NAND v7)
+- Firmware ver: 11.02.00
+- Controller: Phison PS5019-E19-35 CE2424E TG5X28 001CC
 
 ## Photos
 Reference photo, will be used throughout the readme

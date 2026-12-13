@@ -7,6 +7,6 @@ The WD SSDs follow a specific naming scheme as seen here:
 
 | Component | Description |
 |---|---|
-| `HV` | Major hardware variant (`CH`) |
+| `HV` | Hardware market (`CH` OEM) |
 | `PF` | Product family (`SN`) |
 | `TIER` | Model tier (`530`, `560`) |

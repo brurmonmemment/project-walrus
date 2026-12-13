@@ -7,12 +7,12 @@ The SSSTC SSDs follow a specific naming scheme as seen here:
 
 | Component | Description |
 |---|---|
-| `X` | Hardware family, X for Xbox |
-| `HV` | Major hardware variant (`A1`, `B2`) |
+| `X` | Hardware market (`X` OEM likely Xbox Specific) |
+| `HV` | Product family (`A1`, `A2`, `B2`) |
 | `??` | No idea, however there's 2 different markings (`31`, `3D`) |
 | `CAP` | Advertised capacity in GB (`512`, `1024`) |
 
-## Known Variants
+## Known Product Families
 ### A1
 A1 is the first major variant of the SSD, found in the early (or at least pre-2024 refresh) Xbox models.
 
@@ -30,9 +30,11 @@ Interestingly, some people have taken the liberty to buy a ripped SSD from an Xb
 This, of course, makes sense. These drives are likely bog standard NVMe SSDs with some slightly modified firmware to work better with the Xbox, but not too custom to work outside of that.
 
 ### A2
-A2 appears to be a newer revision of the A1. I don't have a writeup for this.
+A2 appears to be a newer revision of the A1. I don't have much info on this.
 
-Reports indicate that this is just a slightly faster version of the A1 with the same compatibility.
+Reports indicate that this is just a slightly faster version of the A1 with similar compatibility. According to Assurant Technologies, the A2 and A1 SSDs work with (again) the Steam Deck, some Surface tablets and laptops, and "any Dell/HP/Lenovo laptops that use 2230 PCIe NVMe drives". However, the Surface Pro 8 has broken compatibility, and some of the SSDs actually cause the tablet to crash.
+
+All the internal SSDs in Xboxes (including the SSSTC A series and the WD CH SN500 series) actually had firmware pushed to them via system updates that blocked the Xbox from using these drives in the expansion slots at the firmware level. While some SSDs were blocked, others weren't (yet) until Microsoft caught up.
 
 ### B2
 B2 is the newer revision of the SSDs, potentially from the 2024 Xbox Series refresh. From what I've gathered, there's no info on this version at all outside the repo.
@@ -48,4 +50,5 @@ A1 (NAND) - https://www.techpowerup.com/ssd-specs/ssstc-xa1-31512-512-gb.d2980 \
 A1 (estimated start of SK's V5 NAND production) - https://www.cleanroomtechnology.com/news/article_page/Industryfirst_CTFbased_4D_NAND_Flash_hits_the_market/148698 \
 A1 (report of working Xbox SSD in Steam Deck) - https://www.reddit.com/r/SteamDeck/comments/xfq5uw/ssd_fetched_from_xbox_series_s/ \
 A1 (report of working Xbox SSD in Steam Deck/Expansion) - https://www.reddit.com/r/XboxSeriesS/comments/129uz7p/xa131512_2230_drive_turned_into_expansion/ \
+A1/A2 (compatibility list) - https://assuranttech.net/product/1tb-lite-on-ssstc-m-2-2230-nvme-pcie-4-0x2-ssd-solid-xa1-xa2-ch-steamdeck/ \
 B2 (estimated start of SK's V7 NAND production) - https://www.tomshardware.com/news/sk-hynix-to-start-volume-production-of-ddr5-in-2h-2021
